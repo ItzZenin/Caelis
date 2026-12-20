@@ -94,7 +94,7 @@ fun SettingsScreen(vm: AppViewModel) {
                 Spacer(Modifier.width(14.dp))
                 Column {
                     Text("Caelis 0.1", style = MaterialTheme.typography.titleMedium)
-                    Text("Caelis — Latin for "in the heavens". Built to be honest about what she knows, what she did, and what she remembers.",
+                    Text("Caelis — Latin for \"in the heavens\". Built to be honest about what she knows, what she did, and what she remembers.",
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }

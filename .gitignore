@@ -10,3 +10,4 @@ tools/gradle-*/
 *.log
 tools/versions.txt
 *.gguf
+.kotlin/
